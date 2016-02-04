@@ -29,49 +29,48 @@
 
 ## Thu, Feb 25
 
-  * Morning: How to read a scientific paper (Jennifer)
-  * Afternoon, 1:30pm start: Modeling microbial growth (Rotem)
+  * Morning: How to read a scientific paper (XXX,XXX)
+  * Afternoon, 1:30pm start: Modeling microbial growth (XXX)
   * Homework:
       - Finish "How to read a scientific paper" question sheets
       - Put together 1st draft of experimental designs
 
 ## Fri, Feb 26
 
-  * Morning: Experimental planning (Allison, Colin) 
-  * Bus to Duke 11 am, tour of sequencing facility, lunch
-  * Afternoon: Experimental Setup (Colin, Paul, Amy, Jordan) [DUKE]
+  * Morning: Experimental planning (Cynthia, XXX) [@DUKE]
+  * Afternoon: Experimental Setup (Cynthia, XXX, XXX, XXX) [@DUKE]
 
 
 ## Mon, Feb 29
 
   * Bus to Duke - 9:30 am
-  * Morning: Microscopy (Colin/Allison?)  [DUKE]
+  * Morning: Microscopy (Colin/Allison?)  [@DUKE]
   * Bus back to NCSSM
-  * Afternoon, 1:45pm start: Analysis of growth data (Peter, Rotem) 
+  * Afternoon, 1:45pm start: Analysis of growth data (XXX,XXX) 
 
 ## Tue, Mar 01
 
-  * Morning: How to present a scientific poster (Jennifer)
-  * Morning: Setup of computing environments for simulations (Paul)
+  * Morning: How to present a scientific poster (XXX,XXX)
+  * Morning: Setup of computing environments for simulations (XXX)
     * Download and install the [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/)
     * [Introduction to Python](https://github.com/magwenelab/mini-term-2014/raw/master/intro-to-python.pdf)
-  * Afternoon: Simulating gene networks I (Paul, Peter)
+  * Afternoon: Simulating gene networks I (XXX, XXX)
     * Ipython notebook: [ode-modeling1.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling1.ipynb)
     * Python scripts: see https://github.com/magwenelab/mini-term-2014
 
 ## Wed, Mar 02
 
-  * Morning: Simulating gene networks II (Paul, Peter)
+  * Morning: Simulating gene networks II (XXX, XXX)
     * Ipython notebook: [ode-modeling2.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling2.ipynb)
-  * Afternoon: Simulating gene networks III (Paul, Peter)
+  * Afternoon: Simulating gene networks III (XXX, XXX)
     * Ipython notebook: [ode-modeling3.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling3.ipynb)
     * [repressilator.py](https://github.com/magwenelab/mini-term-2014/raw/master/repressilator.py)
     * [repress-fig.png](https://github.com/magwenelab/mini-term-2014/raw/master/repress-fig.png)
 
 ## Thur, Mar 03
 
-  * Morning: Work on posters (Jennifer, Amy)
-  * Afternoon: Work on posters (Rotem)
+  * Morning: Work on posters (XXX, XXX)
+  * Afternoon: Work on posters (Cynthia, XXX)
 
 ## Fri, Feb Mar 04
   * Poster session - 12:30 pm, NCSSM library

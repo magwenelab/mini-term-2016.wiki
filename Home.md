@@ -29,7 +29,7 @@
 
 ## Thu, Feb 25
 
-  * Morning: How to read a scientific paper (XXX,XXX)
+  * Morning: How to read a scientific paper (Mar,XXX)
   * Afternoon, 1:30pm start: Modeling microbial growth (XXX)
   * Homework:
       - Finish "How to read a scientific paper" question sheets
@@ -37,8 +37,8 @@
 
 ## Fri, Feb 26
 
-  * Morning: Experimental planning (Cynthia, XXX) [@DUKE]
-  * Afternoon: Experimental Setup (Cynthia, XXX, XXX, XXX) [@DUKE]
+  * Morning: Experimental planning (Cynthia, Mar) [@DUKE]
+  * Afternoon: Experimental Setup (Cynthia, Mar, XXX, XXX) [@DUKE]
 
 
 ## Mon, Feb 29

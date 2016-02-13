@@ -29,7 +29,7 @@
 
 ## Thu, Feb 25
 
-  * Morning: How to read a scientific paper (Mar,XXX)
+  * Morning: How to read a scientific paper (Mar,Raven)
   * Afternoon, 1:30pm start: Modeling microbial growth (XXX)
   * Homework:
       - Finish "How to read a scientific paper" question sheets
@@ -70,7 +70,7 @@
 ## Thur, Mar 03
 
   * Morning: Work on posters (XXX, XXX)
-  * Afternoon: Work on posters (Cynthia, XXX)
+  * Afternoon: Work on posters (Cynthia, Raven)
 
 ## Fri, Feb Mar 04
   * Poster session - 12:30 pm, NCSSM library

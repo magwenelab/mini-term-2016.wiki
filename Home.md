@@ -37,8 +37,8 @@
 
 ## Fri, Feb 26
 
-  * Morning: Experimental planning (Cynthia, Mar) [@DUKE]
-  * Afternoon: Experimental Setup (Cynthia, Mar, XXX, XXX) [@DUKE]
+  * Morning: Experimental planning (Cynthia, Mar, Selcan, Cullen) [@DUKE]
+  * Afternoon: Experimental Setup (Cynthia, Mar, Cullen, Paul) [@DUKE]
 
 
 ## Mon, Feb 29
@@ -54,13 +54,13 @@
   * Morning: Setup of computing environments for simulations (Diana)
     * Download and install the [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/)
     * [Introduction to Python](https://github.com/magwenelab/mini-term-2014/raw/master/intro-to-python.pdf)
-  * Afternoon: Simulating gene networks I (Diana, XXX)
+  * Afternoon: Simulating gene networks I (Diana, Paul)
     * Ipython notebook: [ode-modeling1.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling1.ipynb)
     * Python scripts: see https://github.com/magwenelab/mini-term-2014
 
 ## Wed, Mar 02
 
-  * Morning: Simulating gene networks II (Diana, XXX)
+  * Morning: Simulating gene networks II (Diana, Paul)
     * Ipython notebook: [ode-modeling2.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling2.ipynb)
   * Afternoon: Simulating gene networks III (XXX, XXX)
     * Ipython notebook: [ode-modeling3.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling3.ipynb)

@@ -35,14 +35,13 @@
 
  * [Microbial Growth Spreadsheet](https://github.com/magwenelab/mini-term-2014/raw/master/Microbial-Growth-Spreadsheet.xlsx)
 
- * [Yeast Projects, Experimental Design](https://github.com/magwenelab/mini-term-2014/raw/master/miniterm-2014-yeast-expts.pdf)
 
 # Schedule - start at 9:30 am unless otherwise noted
 
 ## Thu, Feb 25
 
   * Morning: How to read a scientific paper and present a poster (Mar,Raven)
-  * Afternoon, 1:30pm start: Modeling microbial growth (Amy Schmid)
+  * Afternoon, 1:30pm start: Measuring and modeling microbial growth (Amy Schmid)
   * Homework:
       - Finish "How to read a scientific paper" question sheets
       - Put together 1st draft of experimental designs
@@ -57,6 +56,8 @@
 
   * Morning: Analysis of growth data I (Cullen, Amy Schmid) 
   * Afternoon: Analysis of growth data II (Cullen)
+  * Homework:
+    - Continue analyzing your growth data
 
 ## Tue, Mar 01
 
@@ -66,6 +67,8 @@
   * Afternoon: Simulating gene networks I (Diana, Paul)
     * Ipython notebook: [ode-modeling1.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling1.ipynb)
     * Python scripts: see https://github.com/magwenelab/mini-term-2014
+  * Homework
+    - Continue exploration of simulation models on your own time
 
 ## Wed, Mar 02
 
@@ -76,11 +79,16 @@
     * [repress-fig.png](https://github.com/magwenelab/mini-term-2014/raw/master/repress-fig.png)
     * Python scripts: see https://github.com/magwenelab/mini-term-2014
   * Afternoon: Finish data analysis and work on posters (Cullen, Raven)
+  * Homework
+    - Continue working on poster
+    - If time/interest allows consider modeling the gene expression
 
 ## Thur, Mar 03
 
   * Morning: Work on posters (Cullen, Cindy)
   * Afternoon: Work on posters (Cindy, Raven)
+  * Homework
+    - Finish your poster by midnight(Confirm with Dr. Scheck)
 
 ## Fri, Feb Mar 04
   * Poster session - 12:30 pm, NCSSM library

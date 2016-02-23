@@ -46,21 +46,19 @@
 
 ## Fri, Feb 26
 
-  * Morning: Experimental planning (Cynthia, Mar, Selcan, Cullen) [@DUKE]
-  * Afternoon: Experimental Setup (Cynthia, Mar, Cullen, Paul) [@DUKE]
+  * Morning: Experimental planning (Cynthia, Mar, Selcan, Cullen, Paul) [@DUKE]
+  * Afternoon: Experimental Setup (Cynthia, Mar, Cullen, Selcan) [@DUKE]
 
 
 ## Mon, Feb 29
 
-  * Bus to Duke - 9:30 am
-  * Morning: Microscopy (Colin/Allison?)  [@DUKE]
-  * Bus back to NCSSM
-  * Afternoon, 1:45pm start: Analysis of growth data (Cullen,XXX) 
+  * Analysis of growth data I (Cullen,XXX) 
+  * Analysis of growth data II
 
 ## Tue, Mar 01
 
   * Morning: How to present a scientific poster (XXX,XXX)
-  * Morning: Setup of computing environments for simulations (Diana,Cullen)
+  * Morning: Setup of computing environments for simulations (Diana, Cullen)
     * Download and install the [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/)
     * [Introduction to Python](https://github.com/magwenelab/mini-term-2014/raw/master/intro-to-python.pdf)
   * Afternoon: Simulating gene networks I (Diana, Cullen, Paul)

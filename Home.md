@@ -1,8 +1,6 @@
 ## Assigned Readings
 
- * Hohmann S. Control of high osmolarity signalling in the yeast Saccharomyces cerevisiae. FEBS Lett. 2009 Dec 17;583(24):4025-9. PPMID: 19878680. http://dx.doi.org/10.1016/j.febslet.2009.10.069
-
- * Regulation of cross-talk in yeast MAPK signaling pathways. Saito H. Curr Opin Microbiol. 2010 Dec;13(6):677-83. . Epub 2010 Sep 27. Review. PMID: 20880736 http://dx.doi.org/10.1016/j.mib.2010.09.001
+ * Hohmann, S. (2015). An integrated view on a eukaryotic osmoregulation system. Current Genetics, 61(3), 373–382. http://doi.org/10.1007/s00294-015-0475-0
 
  * Uri Alon. Network motifs: theory and experimental approaches. Nat Rev Genet, 8(6):450–61, Jun 2007. http://dx.doi.org/10.1038/nrg2102. 
    - A PDF of this article can be downloaded from [Uri Alon's website](http://www.weizmann.ac.il/mcb/UriAlon/publication/all)

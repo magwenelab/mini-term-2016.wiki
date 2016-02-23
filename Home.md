@@ -1,3 +1,14 @@
+## 2016 Duke Team
+  * Amy Schmid
+  * Paul Magwene
+  * Mar Martinez
+  * Cynthia Darnell
+  * Raven Bier
+  * Diana Vera Cruz
+  * Cullen Roth
+  * Selcan Aydin
+ 
+
 ## Assigned Readings
 
  * Hohmann, S. (2015). An integrated view on a eukaryotic osmoregulation system. Current Genetics, 61(3), 373–382. http://doi.org/10.1007/s00294-015-0475-0

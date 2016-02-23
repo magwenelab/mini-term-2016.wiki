@@ -22,14 +22,14 @@
 
  * Schmid, A., D. Reiss, M. Pan, T. Koide and N. Baliga. A single transcription factor regulates evolutionarily diverse but functionally linked metabolic pathways in response to nutrient availability. Molecular Systems Biology, 5:282. http://dx.doi.org/10.1038/msb.2009.40
 
+* Zwietering MH, Jongenburger I, Rombouts FM, van 't Riet K. 1990. Modeling of the bacterial growth curve. Appl Environ Microbiol. 1990 Jun;56(6):1875-81. PMID: 16348228; http://www.ncbi.nlm.nih.gov/pmc/articles/PMC184525/
+
 ## Reading Guides
 
  * [Reading Guide, Schmid et al. 2009](https://github.com/magwenelab/mini-term-2014/raw/master/Reading%20Guide_Schmidetal2009.doc)
  * [Reading Guide, Alon 2007](https://github.com/magwenelab/mini-term-2014/raw/master/Reading%20Guide_Alon2007.doc)
 
 ## Other useful documents
-
- * Zwietering MH, Jongenburger I, Rombouts FM, van 't Riet K. 1990. Modeling of the bacterial growth curve. Appl Environ Microbiol. 1990 Jun;56(6):1875-81. PMID: 16348228; http://www.ncbi.nlm.nih.gov/pmc/articles/PMC184525/
 
  * Rotem's Notes on [Modeling Microbial Growth](https://github.com/magwenelab/mini-term-2014/blob/master/modeling-microbial-growth-notes.pdf)
 

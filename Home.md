@@ -51,8 +51,8 @@
 
 ## Mon, Feb 29
 
-  * Analysis of growth data I (Cullen,XXX) 
-  * Analysis of growth data II
+  * Morning: Analysis of growth data I (Cullen, Amy) 
+  * Afternoon: Analysis of growth data II
 
 ## Tue, Mar 01
 

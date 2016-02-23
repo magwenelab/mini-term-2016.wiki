@@ -7,6 +7,9 @@
   * Diana Vera Cruz
   * Cullen Roth
   * Selcan Aydin
+##NCSSM team
+  * Amy Sheck
+  * Monique Williams
  
 
 ## Assigned Readings
@@ -38,7 +41,7 @@
 ## Thu, Feb 25
 
   * Morning: How to read a scientific paper and present a poster (Mar,Raven)
-  * Afternoon, 1:30pm start: Modeling microbial growth (Amy)
+  * Afternoon, 1:30pm start: Modeling microbial growth (Amy Schmid)
   * Homework:
       - Finish "How to read a scientific paper" question sheets
       - Put together 1st draft of experimental designs
@@ -51,7 +54,7 @@
 
 ## Mon, Feb 29
 
-  * Morning: Analysis of growth data I (Cullen, Amy) 
+  * Morning: Analysis of growth data I (Cullen, Amy Schmid) 
   * Afternoon: Analysis of growth data II (Cullen)
 
 ## Tue, Mar 01

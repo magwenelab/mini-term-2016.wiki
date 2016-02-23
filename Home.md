@@ -88,7 +88,7 @@
   * Morning: Work on posters (Cullen, Cindy)
   * Afternoon: Work on posters (Cindy, Raven)
   * Homework
-    - Finish your poster by midnight(Confirm with Dr. Scheck)
+    - Finish your poster by midnight(Confirm with Dr. Sheck)
 
 ## Fri, Feb Mar 04
   * Poster session - 12:30 pm, NCSSM library

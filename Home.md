@@ -37,8 +37,8 @@
 
 ## Thu, Feb 25
 
-  * Morning: How to read a scientific paper (Mar,Raven)
-  * Afternoon, 1:30pm start: Modeling microbial growth (XXX)
+  * Morning: How to read a scientific paper and present a poster (Mar,Raven)
+  * Afternoon, 1:30pm start: Modeling microbial growth (Amy)
   * Homework:
       - Finish "How to read a scientific paper" question sheets
       - Put together 1st draft of experimental designs
@@ -52,12 +52,11 @@
 ## Mon, Feb 29
 
   * Morning: Analysis of growth data I (Cullen, Amy) 
-  * Afternoon: Analysis of growth data II
+  * Afternoon: Analysis of growth data II (Cullen)
 
 ## Tue, Mar 01
 
-  * Morning: How to present a scientific poster (XXX,XXX)
-  * Morning: Setup of computing environments for simulations (Diana, Cullen)
+  * Morning: Setup of computing environments for simulations (Diana, Paul)
     * Download and install the [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/)
     * [Introduction to Python](https://github.com/magwenelab/mini-term-2014/raw/master/intro-to-python.pdf)
   * Afternoon: Simulating gene networks I (Diana, Paul)
@@ -68,15 +67,16 @@
 
   * Morning: Simulating gene networks II (Diana,Paul)
     * Ipython notebook: [ode-modeling2.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling2.ipynb)
-  * Afternoon: Simulating gene networks III (Cullen, XXX)
     * Ipython notebook: [ode-modeling3.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling3.ipynb)
     * [repressilator.py](https://github.com/magwenelab/mini-term-2014/raw/master/repressilator.py)
     * [repress-fig.png](https://github.com/magwenelab/mini-term-2014/raw/master/repress-fig.png)
+    * Python scripts: see https://github.com/magwenelab/mini-term-2014
+  * Afternoon: Finish data analysis and work on posters (Cullen, Raven)
 
 ## Thur, Mar 03
 
-  * Morning: Work on posters (Cullen, XXX)
-  * Afternoon: Work on posters (Cynthia, Raven)
+  * Morning: Work on posters (Cullen, Cindy)
+  * Afternoon: Work on posters (Cindy, Raven)
 
 ## Fri, Feb Mar 04
   * Poster session - 12:30 pm, NCSSM library

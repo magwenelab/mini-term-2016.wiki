@@ -66,7 +66,7 @@
     * Download and install the [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/)
     * [Introduction to Python](https://github.com/magwenelab/mini-term-2014/raw/master/intro-to-python.pdf)
   * Afternoon: Simulating gene networks I (Diana, Paul)
-    * Ipython notebook: [ode-modeling1.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling1.ipynb)
+    * Ipython notebook: [ode-modeling1.ipynb](https://github.com/magwenelab/mini-term-2016/blob/master/ode-modeling1.ipynb)
     * Python scripts: see https://github.com/magwenelab/mini-term-2014
   * Homework
     - Continue exploration of simulation models on your own time
@@ -74,8 +74,8 @@
 ## Wed, Mar 02
 
   * Morning: Simulating gene networks II (Diana,Paul)
-    * Ipython notebook: [ode-modeling2.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling2.ipynb)
-    * Ipython notebook: [ode-modeling3.ipynb](https://github.com/magwenelab/mini-term-2014/raw/master/ode-modeling3.ipynb)
+    * Ipython notebook: [ode-modeling2.ipynb](https://github.com/magwenelab/mini-term-2016/blob/master/ode-modeling2.ipynb)
+    * Ipython notebook: [ode-modeling3.ipynb](https://github.com/magwenelab/mini-term-2016/blob/master/ode-modeling3.ipynb)
     * [repressilator.py](https://github.com/magwenelab/mini-term-2014/raw/master/repressilator.py)
     * [repress-fig.png](https://github.com/magwenelab/mini-term-2014/raw/master/repress-fig.png)
     * Python scripts: see https://github.com/magwenelab/mini-term-2014

@@ -56,7 +56,9 @@
 ## Mon, Feb 29
 
   * Morning: Analysis of growth data I (Cullen, Amy Schmid) 
+    
     -[Analysis in MatLab](https://github.com/magwenelab/mini-term-2016/raw/master/miniterm_matlab_scripts.zip)
+    -[Tutorial in MatLab](https://github.com/magwenelab/mini-term-2016/raw/master/Matlab_Tutorial.pdf)
   * Afternoon: Analysis of growth data II (Cullen)
   * Homework:
     - Continue analyzing your growth data

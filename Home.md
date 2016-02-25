@@ -60,7 +60,7 @@
   * Homework:
     - Continue analyzing your growth data
 
-## Tue, Mar 01
+## Tue, Mar 01 [9:45am start time]
 
   * Morning: Setup of computing environments for simulations (Diana, Paul)
     * Download and install the [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/)
@@ -71,7 +71,7 @@
   * Homework
     - Continue exploration of simulation models on your own time
 
-## Wed, Mar 02
+## Wed, Mar 02 [9:45am start time]
 
   * Morning: Simulating gene networks II (Diana,Paul)
     * Ipython notebook: [ode-modeling2.ipynb](https://github.com/magwenelab/mini-term-2016/blob/master/ode-modeling2.ipynb)

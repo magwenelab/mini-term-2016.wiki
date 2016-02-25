@@ -27,6 +27,7 @@
 ## Reading Guides
 
  * [Reading Guide, Schmid et al. 2009](https://github.com/magwenelab/mini-term-2014/raw/master/Reading%20Guide_Schmidetal2009.doc)
+ * [Reading Guide, Hohmann 2015](https://github.com/magwenelab/mini-term-2016/raw/master/hohman-2015-reading-guide.doc)
  * [Reading Guide, Alon 2007](https://github.com/magwenelab/mini-term-2014/raw/master/Reading%20Guide_Alon2007.doc)
 
 ## Other useful documents

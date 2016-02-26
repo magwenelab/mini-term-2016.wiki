@@ -77,9 +77,6 @@
 
   * Morning: Simulating gene networks II (Diana,Paul)
     * Ipython notebook: [ode-modeling2.ipynb](https://github.com/magwenelab/mini-term-2016/blob/master/ode-modeling2.ipynb)
-    * Ipython notebook: [ode-modeling3.ipynb](https://github.com/magwenelab/mini-term-2016/blob/master/ode-modeling3.ipynb)
-    * [repressilator.py](https://github.com/magwenelab/mini-term-2014/raw/master/repressilator.py)
-    * [repress-fig.png](https://github.com/magwenelab/mini-term-2014/raw/master/repress-fig.png)
     * Python scripts: see https://github.com/magwenelab/mini-term-2014
   * Afternoon: Finish data analysis and work on posters (Cullen, Raven)
   * Homework

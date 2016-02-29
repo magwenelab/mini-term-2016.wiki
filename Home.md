@@ -61,7 +61,8 @@
   * Afternoon: Analysis of growth data II (Cullen)
       - [Yeast Growth Data](https://github.com/magwenelab/mini-term-2016/raw/master/yeast-data-Feb2616.xls)
       - [Halobacterium Growth Data](https://github.com/magwenelab/mini-term-2016/raw/master/ST_2.xls)
-      - [Halobacterium Growth Data](https://github.com/magwenelab/mini-term-2016/raw/master/yeast-data-Feb2616.xls)
+      - [Halobacterium Growth Data](https://github.com/magwenelab/mini-term-2016/raw/master/repl1_1451_salt_phenotype.xls)
+      - [Halobacterium Growth Data](https://github.com/magwenelab/mini-term-2016/raw/master/repl2_saltgrowth.xls)
   * Homework:
     - Continue analyzing your growth data
 

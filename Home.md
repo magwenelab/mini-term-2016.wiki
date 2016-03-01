@@ -70,7 +70,7 @@
 
   * Morning: Setup of computing environments for simulations (Diana, Paul)
     * Download and install the [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/)
-    * [Introduction to Python](https://github.com/magwenelab/mini-term-2014/raw/master/intro-to-python.pdf)
+    * [Introduction to Python](https://github.com/magwenelab/mini-term-2016/raw/master/Intro-Numerical-Computing-Python.pdf)
   * Afternoon: Simulating gene networks I (Diana, Paul)
     * Ipython notebook: [ode-modeling1.ipynb](https://github.com/magwenelab/mini-term-2016/blob/master/ode-modeling1.ipynb)
     * Python scripts: see https://github.com/magwenelab/mini-term-2014
